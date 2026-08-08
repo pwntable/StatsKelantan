@@ -1,0 +1,419 @@
+{
+    "parlimen": [
+        {
+            "code": "P019",
+            "name": "Tumpat",
+            "representative": "Mumtaz Md Nawi",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P020",
+            "name": "Pengkalan Chepa",
+            "representative": "Ahmad Marzuk Shaary",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P021",
+            "name": "Kota Bharu",
+            "representative": "Takiyuddin Hassan",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P022",
+            "name": "Pasir Mas",
+            "representative": "Ahmad Fadhli Shaari",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P023",
+            "name": "Rantau Panjang",
+            "representative": "Siti Zailah Mohd Yusoff",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P024",
+            "name": "Kubang Kerian",
+            "representative": "Tuan Ibrahim Tuan Man",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P025",
+            "name": "Bachok",
+            "representative": "Mohd Syahir Che Sulaiman",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P026",
+            "name": "Ketereh",
+            "representative": "Khlir Mohd Nor",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P027",
+            "name": "Tanah Merah",
+            "representative": "Ikmal Hisham Abdul Aziz",
+            "party": "Bebas",
+            "coalition": null
+        },
+        {
+            "code": "P028",
+            "name": "Pasir Puteh",
+            "representative": "Nik Muhammad Zawawi Salleh",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P029",
+            "name": "Machang",
+            "representative": "Wan Ahmad Fayhsal Wan Ahmad Kamal",
+            "party": "Bebas",
+            "coalition": null
+        },
+        {
+            "code": "P030",
+            "name": "Jeli",
+            "representative": "Zahari Kechik",
+            "party": "Bebas",
+            "coalition": null
+        },
+        {
+            "code": "P031",
+            "name": "Kuala Krai",
+            "representative": "Abdul Latiff Abdul Rahman",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "P032",
+            "name": "Gua Musang",
+            "representative": "Mohd Azizi Abu Naim",
+            "party": "Bebas",
+            "coalition": null
+        }
+    ],
+    "dun": [
+        {
+            "code": "N01",
+            "name": "Pengkalan Kubor",
+            "representative": "Wan Roslan Wan Hamat",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N02",
+            "name": "Kelaboran",
+            "representative": "Mohd Adenan Hassan",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N03",
+            "name": "Pasir Pekan",
+            "representative": "Ahmad Yakob",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N04",
+            "name": "Wakaf Bharu",
+            "representative": "Mohd Rusli Abdullah",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N05",
+            "name": "Kijang",
+            "representative": "Dr. Izani Husin",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N06",
+            "name": "Chempaka",
+            "representative": "Nik Asma' Bahrum Nik Abdullah",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N07",
+            "name": "Panchor",
+            "representative": "Mohd Amar Abdullah",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N08",
+            "name": "Tanjong Mas",
+            "representative": "Rohani Ibrahim",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N09",
+            "name": "Kota Lama",
+            "representative": "Hafidzah Mustakim",
+            "party": "AMANAH",
+            "coalition": "PH"
+        },
+        {
+            "code": "N10",
+            "name": "Bunut Payong",
+            "representative": "Shaari Mat Yaman",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N11",
+            "name": "Tendong",
+            "representative": "Rozi Muhamad",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N12",
+            "name": "Pengkalan Pasir",
+            "representative": "Mohd Nasriff Daud",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N13",
+            "name": "Meranti",
+            "representative": "Mohd Nassuruddin Daud",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N14",
+            "name": "Chetok",
+            "representative": "Abdul Razak Abdul Kadir",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N15",
+            "name": "Gual Periok",
+            "representative": "Kamaruzaman Mohamad",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N16",
+            "name": "Apam Putra",
+            "representative": "Ridzuan Hashim",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N17",
+            "name": "Salor",
+            "representative": "Saizol Ismail",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N18",
+            "name": "Pasir Tumboh",
+            "representative": "Abd Rahman Yunus",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N19",
+            "name": "Demit",
+            "representative": "Noor Azam Khamis",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N20",
+            "name": "Tawang",
+            "representative": "Hilmi Abdullah",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N21",
+            "name": "Pantai Irama",
+            "representative": "Abdullah Mat Yasim",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N22",
+            "name": "Jelawat",
+            "representative": "Zameri Mat Nawang",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N23",
+            "name": "Melor",
+            "representative": "Wan Rohimi Wan Daud",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N24",
+            "name": "Kadok",
+            "representative": "Azami Md Nor",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N25",
+            "name": "Kok Lanas",
+            "representative": "Mohamed Farid Mohamed Zawawi",
+            "party": "Bebas",
+            "coalition": null
+        },
+        {
+            "code": "N26",
+            "name": "Bukit Panau",
+            "representative": "Abdul Fatah Mahmood",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N27",
+            "name": "Gual Ipoh",
+            "representative": "Bahari Mohamad Nor",
+            "party": "BERSATU",
+            "coalition": "PN"
+        },
+        {
+            "code": "N28",
+            "name": "Kemahang",
+            "representative": "Md Anizam Ab Rahman",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N29",
+            "name": "Selising",
+            "representative": "Tuan Mohd Saripuddin Tuan Ismail",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N30",
+            "name": "Limbongan",
+            "representative": "Nor Asilah Mohamed Zin",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N31",
+            "name": "Semerak",
+            "representative": "Nor Sham Sulaiman",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N32",
+            "name": "Gaal",
+            "representative": "Mohd Rodzi Jaafar",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N33",
+            "name": "Pulai Chondong",
+            "representative": "Azhar Salleh",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N34",
+            "name": "Temangan",
+            "representative": "Mohamed Fadzli Hassan",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N35",
+            "name": "Kemuning",
+            "representative": "Ahmad Zakhran Mat Noor",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N36",
+            "name": "Bukit Bunga",
+            "representative": "Mohd Almidi Jaafar",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N37",
+            "name": "Air Lanas",
+            "representative": "Kamarudin Md Nor",
+            "party": "BERSATU",
+            "coalition": "PN"
+        },
+        {
+            "code": "N38",
+            "name": "Kuala Balah",
+            "representative": "Abdul Hadi Awang Kechil",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N39",
+            "name": "Mengkebang",
+            "representative": "Zubir Abu Bakar",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N40",
+            "name": "Guchil",
+            "representative": "Hilmi Abdullah",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N41",
+            "name": "Manek Urai",
+            "representative": "Mohd Fauzi Abdullah",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N42",
+            "name": "Dabong",
+            "representative": "Ku Mohd Zaki Ku Hussien",
+            "party": "PAS",
+            "coalition": "PN"
+        },
+        {
+            "code": "N43",
+            "name": "Nenggiri",
+            "representative": "Mohd Azmawi Fikri Abdul Ghani",
+            "party": "UMNO",
+            "coalition": "BN"
+        },
+        {
+            "code": "N44",
+            "name": "Paloh",
+            "representative": "Shaari Mat Hussain",
+            "party": "BERSATU",
+            "coalition": "PN"
+        },
+        {
+            "code": "N45",
+            "name": "Galas",
+            "representative": "Mohd Syahbuddin Hashim",
+            "party": "UMNO",
+            "coalition": "BN"
+        }
+    ]
+}

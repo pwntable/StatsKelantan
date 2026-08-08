@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ms" class="h-full w-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papan Pemantauan AKSB Kelantan - Pemantauan Gangguan Air & GIS Mukim</title>
+  <meta name="description" content="Portal GIS Interaktif & Pemantauan Gangguan Bekalan Air Air Kelantan Sdn Bhd (AKSB) mengikut Mukim dan Jajahan Negeri Kelantan.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💧</text></svg>">
+
+  <!-- Open Source Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Leaflet 1.9.4 CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+  <!-- Modular App Stylesheet -->
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <!-- External GIS Dependencies -->
+  <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+  <script src="https://unpkg.com/osmtogeojson@3.0.0-beta.5/osmtogeojson.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+<body>
+
+  <div id="app-container">
+
+    <!-- Top Header Bar -->
+    <header id="top-bar">
+      <div class="top-brand">
+        <div class="brand-icon">
+          <i class="fa-solid fa-chart-line"></i>
+        </div>
+        <div class="brand-text">
+          <h1>StatsKelantan <span style="font-size: 10px; padding: 2px 6px; background: rgba(0,229,255,0.2); color: #00e5ff; border-radius: 4px; border: 1px solid rgba(0,229,255,0.3);">CIVIC GOVERNANCE GIS</span></h1>
+          <p>Pemantauan Pembangunan, Ketelusan Tender, Agensi & Prestasi YB</p>
+        </div>
+      </div>
+
+      <div class="metrics-ribbon">
+        <div class="metric-pill success">
+          <i class="fa-solid fa-money-bill-trend-up"></i>
+          <span>Pelaburan Projek:</span>
+          <span class="val" id="stat-pelaburan">RM 2.02B</span>
+        </div>
+        <div class="metric-pill info">
+          <i class="fa-solid fa-file-contract"></i>
+          <span>Tender Aktif:</span>
+          <span class="val" id="stat-tender">5</span>
+        </div>
+        <div class="metric-pill danger">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span>Aduan Kerosakan:</span>
+          <span class="val" id="stat-aktif">0</span>
+        </div>
+        <div class="metric-pill warning">
+          <i class="fa-solid fa-user-tie"></i>
+          <span>Kerusi YB:</span>
+          <span class="val" id="stat-yb">59 Kawasan</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Sidebar Toggle -->
+    <button id="mobile-sidebar-toggle" aria-label="Buka Menu Sidebar">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Sidebar Panel -->
+    <aside id="sidebar">
+      <div class="sidebar-controls">
+        <!-- 4 Core Navigation Module Tabs -->
+        <div class="module-tabs">
+          <button class="mod-tab-btn active" data-mod="projek">
+            <i class="fa-solid fa-building-flag"></i> Projek & Tender
+          </button>
+          <button class="mod-tab-btn" data-mod="aduan">
+            <i class="fa-solid fa-triangle-exclamation"></i> Aduan Kerosakan
+          </button>
+          <button class="mod-tab-btn" data-mod="yb">
+            <i class="fa-solid fa-user-tie"></i> Prestasi YB
+          </button>
+          <button class="mod-tab-btn" data-mod="agensi">
+            <i class="fa-solid fa-landmark"></i> Agensi
+          </button>
+        </div>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-input" placeholder="Cari Projek, Tender, Kontraktor, YB, DUN, Parlimen..." autocomplete="off">
+        </div>
+
+        <div class="filter-section">
+          <select id="category-select" class="category-select">
+            <option value="all">🌐 Semua Sektor Pembangunan</option>
+            <option value="rail">🚆 ECRL & Rel Pengangkutan</option>
+            <option value="road">🛣️ Jalan Raya & Jambatan (JKR)</option>
+            <option value="water">💧 Bekalan Air (AKSB / SPAN)</option>
+            <option value="flood">🌊 Tebat Banjir & Sungai (JPS)</option>
+            <option value="building">🏛️ Infrastruktur PBT & Awam</option>
+          </select>
+
+          <div class="status-tabs">
+            <button class="tab-btn active" data-tab="all">Semua</button>
+            <button class="tab-btn tab-aktif" data-tab="aktif">🔴 Aktif</button>
+            <button class="tab-btn" data-tab="upcoming">⏳ Dalam Tender</button>
+            <button class="tab-btn" data-tab="archive">📜 Selesai</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-content">
+        <div class="list-header-bar">
+          <div>
+            <span id="section-title-label">Senarai Projek & Tender</span>
+            (<span id="notice-count-badge">0</span>)
+          </div>
+          <div style="display:flex; align-items:center; gap:6px;">
+            <select id="year-select" class="year-select-dropdown" title="Tapis Mengikut Tahun">
+              <option value="all">📅 Semua Tahun</option>
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+            </select>
+            <i class="fa-solid fa-list-check"></i>
+          </div>
+        </div>
+
+        <div id="notice-list-container">
+          <!-- Dynamically Rendered Cards -->
+        </div>
+      </div>
+
+      <div class="sidebar-footer" style="flex-direction: column; gap: 8px;">
+        <div style="display: flex; gap: 8px; width: 100%;">
+          <button class="btn-footer" id="btn-fetch-live">
+            <i class="fa-solid fa-rotate"></i> Live API
+          </button>
+          <button class="btn-footer" id="btn-zoom-kelantan">
+            <i class="fa-solid fa-expand"></i> Peta Kelantan
+          </button>
+        </div>
+
+        <div style="display: flex; gap: 6px; width: 100%; justify-content: space-between;">
+          <button class="btn-action-sm" id="btn-trace-boundary" title="Jejak Sempadan Negeri (Trace Animation)">
+            <i class="fa-solid fa-route"></i> Trace
+          </button>
+          <button class="btn-action-sm" id="btn-import-geojson" title="Muat Naik GeoJSON">
+            <i class="fa-solid fa-file-import"></i> Import
+          </button>
+          <button class="btn-action-sm" id="btn-dev-mode" title="Mod Pembangun (GIS Inspector)">
+            <i class="fa-solid fa-code"></i> Dev Mode
+          </button>
+          <input type="file" id="geojson-file-input" accept=".geojson,.json" style="display: none;">
+        </div>
+      </div>
+    </aside>
+
+    <!-- Map Canvas Container -->
+    <main id="map-container">
+      <div id="map"></div>
+
+      <!-- Basemap Switcher Floating Overlay -->
+      <div class="map-floating-controls">
+        <div class="basemap-switcher">
+          <button class="basemap-btn active" data-basemap="dark">
+            <i class="fa-solid fa-moon"></i> Gelap
+          </button>
+          <button class="basemap-btn" data-basemap="street">
+            <i class="fa-solid fa-road"></i> Jalan
+          </button>
+          <button class="basemap-btn" data-basemap="satellite">
+            <i class="fa-solid fa-satellite"></i> Satelit
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Developer Mode GIS Inspector HUD -->
+    <div id="dev-inspector-panel">
+      <div class="dev-hud-header">
+        <span><i class="fa-solid fa-microchip"></i> GIS Inspector (Dev Mode)</span>
+        <span id="dev-hud-fps" style="color: var(--accent-cyan);">60 FPS</span>
+      </div>
+      <div class="dev-hud-grid">
+        <div class="dev-hud-item">
+          <span class="lbl">Sumber Dataset:</span>
+          <span class="val" id="dev-hud-source">Local GeoJSON</span>
+        </div>
+        <div class="dev-hud-item">
+          <span class="lbl">Jumlah Bucu (Vertices):</span>
+          <span class="val" id="dev-hud-vertices">0</span>
+        </div>
+        <div class="dev-hud-item">
+          <span class="lbl">Keluasan Terpilih:</span>
+          <span class="val" id="dev-hud-area">N/A km²</span>
+        </div>
+        <div class="dev-hud-item">
+          <span class="lbl">Tipe Geometri:</span>
+          <span class="val" id="dev-hud-geom">MultiPolygon</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+  </div>
+
+  <!-- Modular Application Engine (ES Module) -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

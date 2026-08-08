@@ -1,0 +1,2212 @@
+{
+  "enrichment_version": "2.0",
+  "enrichment_timestamp": "2026-08-05T09:43:27.235614+00:00",
+  "parlimen": [
+    {
+      "code": "P019",
+      "name": "Tumpat",
+      "representative": "Mumtaz Md Nawi",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "pkptumpatp019@gmail.com",
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": "Pusat Khidmat Parlimen Tumpat, Lot 26, Jalan Setia Utama, Bandar Bentara, 16200 Tumpat, Kelantan",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/MumtazMdNawiOfficial",
+          "instagram": "https://www.instagram.com/mumtazmdnawiofficial",
+          "tiktok": "https://www.tiktok.com/@mumtazmdnawiofficial",
+          "x_twitter": "https://x.com/officialmumtaz",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4058",
+            "https://www.facebook.com/MumtazMdNawiOfficial",
+            "https://www.instagram.com/mumtazmdnawiofficial",
+            "https://www.tiktok.com/@mumtazmdnawiofficial",
+            "https://x.com/officialmumtaz"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Mumtaz Md Nawi\"",
+            "\"Mumtaz Md Nawi\" \"Tumpat\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P020",
+      "name": "Pengkalan Chepa",
+      "representative": "Ahmad Marzuk Shaary",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "marzuk313@gmail.com",
+          "office_phone": "+609-783-1000",
+          "whatsapp_hotline": null,
+          "service_center_address": "Pusat Khidmat Ahli Parlimen Pengkalan Chepa, Kompleks Purnama, Jalan Pengkalan Chepa, 16100 Kelantan.",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/marzukshaary",
+          "instagram": "https://www.instagram.com/ahmadmarzukshaary",
+          "tiktok": "https://www.tiktok.com/@ahmadmarzukshaary",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4059",
+            "https://www.tiktok.com/@malaysia_kini/video/7564397118106946824",
+            "https://www.facebook.com/marzukshaary",
+            "https://www.instagram.com/ahmadmarzukshaary",
+            "https://www.tiktok.com/@ahmadmarzukshaary"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Ahmad Marzuk Shaary\"",
+            "\"Ahmad Marzuk Shaary\" \"Pengkalan Chepa\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P021",
+      "name": "Kota Bharu",
+      "representative": "Takiyuddin Hassan",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "takiyuddinhassan22@gmail.com",
+          "office_phone": "+609-747-3688",
+          "whatsapp_hotline": null,
+          "service_center_address": "PUSAT KHIDMAT AHLI PARLIMEN KOTA BHARU, F8, LOT 473, SEKSYEN 14, 15200 KOTA BHARU, KELANTAN.",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/TakiyuddinHajiHassan",
+          "instagram": "https://www.instagram.com/takiyuddin.hassan",
+          "tiktok": "https://www.tiktok.com/@takiyuddinhassan_dstaki",
+          "x_twitter": "https://x.com/takiyuddin61",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4060",
+            "https://www.tiktok.com/@takiyuddinhassan_dstaki",
+            "https://www.facebook.com/TakiyuddinHajiHassan",
+            "https://www.instagram.com/takiyuddin.hassan",
+            "https://x.com/takiyuddin61"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Takiyuddin Hassan\"",
+            "\"Takiyuddin Hassan\" \"Kota Bharu\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P022",
+      "name": "Pasir Mas",
+      "representative": "Ahmad Fadhli Shaari",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "ahmadfadhlishaari80@gmail.com",
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": "Lot 2848, Kg. Bechah Hilir, Tendong, 17030 Pasir Mas, Kelantan",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/ahmadfadhlishaariofficial",
+          "instagram": "https://www.instagram.com/ahmadfadhlishaari",
+          "tiktok": "https://www.tiktok.com/@ahmadfadhlishaari",
+          "x_twitter": "https://x.com/afadhlishaari",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4061",
+            "https://www.facebook.com/ahmadfadhlishaariofficial",
+            "https://www.instagram.com/ahmadfadhlishaari",
+            "https://www.tiktok.com/@ahmadfadhlishaari",
+            "https://x.com/afadhlishaari"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Ahmad Fadhli Shaari\"",
+            "\"Ahmad Fadhli Shaari\" \"Pasir Mas\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P023",
+      "name": "Rantau Panjang",
+      "representative": "Siti Zailah Mohd Yusoff",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "pusatkhidmatrp@gmail.com",
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": "Pusat Khidmat Ahli Parlimen Rantau Panjang, KM-12, Lebuhraya Rantau Panjang-Pasir Mas, 17000 Pasir Mas, Kelantan Darul Naim",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/SitiZailahYusoff",
+          "instagram": "https://www.instagram.com/sitizailahmohdyusoff",
+          "tiktok": "https://www.tiktok.com/@sitizailahmohdyusoff",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4062",
+            "https://www.facebook.com/SitiZailahYusoff",
+            "https://www.instagram.com/sitizailahmohdyusoff",
+            "https://www.tiktok.com/@sitizailahmohdyusoff"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Siti Zailah Mohd Yusoff\"",
+            "\"Siti Zailah Mohd Yusoff\" \"Rantau Panjang\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P024",
+      "name": "Kubang Kerian",
+      "representative": "Tuan Ibrahim Tuan Man",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "tuanibrahimtuanman@gmail.com",
+          "office_phone": "+609-764-5481",
+          "whatsapp_hotline": null,
+          "service_center_address": "Pusat Khidmat Rakyat Ahli Parlimen Kubang Kerian, Lot 8086, Tingkat 1, Bandar Satelit Pasir Tumboh, 16150 Kota Bharu Kelantan",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/ustaztitm",
+          "instagram": "https://www.instagram.com/titm_official",
+          "tiktok": null,
+          "x_twitter": "https://x.com/titm_official",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4063",
+            "https://www.facebook.com/ustaztitm",
+            "https://www.instagram.com/titm_official",
+            "https://x.com/titm_official"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Ibrahim Man\"",
+            "\"Ibrahim Man\" \"Kubang Kerian\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P025",
+      "name": "Bachok",
+      "representative": "Mohd Syahir Che Sulaiman",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "mpbachok@gmail.com",
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": "Pusat Khidmat Ahli Parlimen Bachok, Kompleks Pendidikan Islam, Lot 3366, Batu 19, Jalan Tok Ayah Zin, Kg. Badak, 16300 Bachok, Kelantan.",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/syahirsulaiman.ss",
+          "instagram": "https://www.instagram.com/syahirnomic",
+          "tiktok": null,
+          "x_twitter": "https://x.com/syahirnomic",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4064",
+            "https://www.tiktok.com/@malaysiagazette/video/7500827882286107911",
+            "https://www.facebook.com/syahirsulaiman.ss",
+            "https://www.instagram.com/syahirnomic",
+            "https://x.com/syahirnomic"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Mohd Syahir Che Sulaiman\"",
+            "\"Mohd Syahir Che Sulaiman\" \"Bachok\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P026",
+      "name": "Ketereh",
+      "representative": "Khlir Mohd Nor",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "mjkhlir1038@gmail.com",
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": "PT 789, Kg. Kubang Kiat, Ketereh, 16450 Kota Bharu, Kelantan.",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/khlir.mohdnor",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4065",
+            "https://www.facebook.com/khlir.mohdnor"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Khlir Mohd Nor\"",
+            "\"Khlir Mohd Nor\" \"Ketereh\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P027",
+      "name": "Tanah Merah",
+      "representative": "Ikmal Hisham Abdul Aziz",
+      "party": "Bebas",
+      "coalition": null,
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "ik.nobletwin@yahoo.com.my",
+          "office_phone": "+603-425-65344",
+          "whatsapp_hotline": null,
+          "service_center_address": "No.15-1, Jalan AU 1A/4B, Taman Keramat Permai, 54200 Kuala Lumpur.",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/ikmalhishamofficial",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4066",
+            "https://www.facebook.com/ikmalhishamofficial"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Ikmal Hisham Abdul Aziz\"",
+            "\"Ikmal Hisham Abdul Aziz\" \"Tanah Merah\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P028",
+      "name": "Pasir Puteh",
+      "representative": "Nik Muhammad Zawawi Salleh",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "pasirputeh@pas.org.my",
+          "office_phone": "+609-785-5333",
+          "whatsapp_hotline": null,
+          "service_center_address": "Bangunan PAS Pasir Puteh, Lot 331-332, Seksyen 1, Jalan Nara, 16800 Pasir Puteh, Kelantan",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/drnikzawawi",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4067",
+            "https://www.facebook.com/drnikzawawi"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Nik Muhammad Zawawi Salleh\"",
+            "\"Nik Muhammad Zawawi Salleh\" \"Pasir Puteh\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P029",
+      "name": "Machang",
+      "representative": "Wan Ahmad Fayhsal Wan Ahmad Kamal",
+      "party": "Bebas",
+      "coalition": null,
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "parlimen@wanfayhsal.my",
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": "Wisma PAS Machang, Jalan Pejabat, Taman Kemahkotaan, 18500 Machang, Kelantan Darul Naim.",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/WanAhmadFayhsal",
+          "instagram": "https://www.instagram.com/wanfayhsal",
+          "tiktok": "https://www.tiktok.com/@wanfayhsal",
+          "x_twitter": "https://x.com/wanfayhsal",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4068",
+            "https://www.facebook.com/WanAhmadFayhsal",
+            "https://www.instagram.com/wanfayhsal",
+            "https://www.tiktok.com/@wanfayhsal",
+            "https://x.com/wanfayhsal"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Wan Ahmad Fayhsal Wan Ahmad Kamal\"",
+            "\"Wan Ahmad Fayhsal Wan Ahmad Kamal\" \"Machang\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P030",
+      "name": "Jeli",
+      "representative": "Zahari Kechik",
+      "party": "Bebas",
+      "coalition": null,
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "pejahliparlimenjeli@gmail.com",
+          "office_phone": "+609-947-0643",
+          "whatsapp_hotline": null,
+          "service_center_address": "PUSAT KHIDMAT AHLI PARLIMEN JELI DB-OFF-6 PLAZA IMT-GT PT 3873 KAMPUNG BUKIT BUNGA 17500 TANAH MERAH KELANTAN",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/ZahariPokJeli",
+          "instagram": "https://www.instagram.com/zahari_kechik",
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4069",
+            "https://www.facebook.com/ZahariPokJeli",
+            "https://www.instagram.com/zahari_kechik"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Zahari Kechik\"",
+            "\"Zahari Kechik\" \"Jeli\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P031",
+      "name": "Kuala Krai",
+      "representative": "Abdul Latiff Abdul Rahman",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "mpkualakrai@gmail.com",
+          "office_phone": "+609-966-9696",
+          "whatsapp_hotline": null,
+          "service_center_address": "Khidmat Komuniti Ustaz Abdul Latiff, Ahli Parlimen Kuala Krai, Jalan Besar Kuala Krai, Guchil 1, 18020 Kuala Krai, Kelantan",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/AbdulLatiffAbdulRahman",
+          "instagram": "https://www.instagram.com/abdullatiff.pas",
+          "tiktok": null,
+          "x_twitter": "https://x.com/abdullatiffpas",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4070",
+            "https://www.facebook.com/AbdulLatiffAbdulRahman",
+            "https://www.instagram.com/abdullatiff.pas",
+            "https://x.com/abdullatiffpas"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Abdul Latiff Abdul Rahman\"",
+            "\"Abdul Latiff Abdul Rahman\" \"Kuala Krai\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "P032",
+      "name": "Gua Musang",
+      "representative": "Mohd Azizi Abu Naim",
+      "party": "Bebas",
+      "coalition": null,
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "kbbersatu.gm@gmail.com",
+          "office_phone": "+609-912-3422",
+          "whatsapp_hotline": null,
+          "service_center_address": "Lot 12422, Tingkat 2, Bangunan Kedai Taman Kesedar Putra 2 Jalan Darussalam, 18300 Gua Musang, Kelantan",
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/MohdAzizAbuNaim",
+          "instagram": "https://www.instagram.com/azizienaim",
+          "tiktok": null,
+          "x_twitter": "https://x.com/azzienaim22",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "HIGH",
+          "primary_sources": [
+            "https://www.parlimen.gov.my/profile-ahli.html?uweb=dr&id=4071",
+            "https://www.facebook.com/MohdAzizAbuNaim",
+            "https://www.instagram.com/azizienaim",
+            "https://x.com/azzienaim22"
+          ],
+          "queries_attempted": [
+            "site:parlimen.gov.my \"Mohd Azizi Abu Naim\"",
+            "\"Mohd Azizi Abu Naim\" \"Gua Musang\" Pusat Khidmat facebook twitter instagram tiktok"
+          ],
+          "notes": null
+        }
+      }
+    }
+  ],
+  "dun": [
+    {
+      "code": "N01",
+      "name": "Pengkalan Kubor",
+      "representative": "Wan Roslan Wan Hamat",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/datowanroslan",
+          "instagram": "https://www.instagram.com/datowanroslan",
+          "tiktok": "https://www.tiktok.com/@wanroslanwanhamat",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Pengkalan_Kubor_(kawasan_negeri)",
+            "https://www.tiktok.com/@wanroslanwanhamat/video/7261135033153441026",
+            "https://www.facebook.com/datowanroslan/",
+            "https://www.instagram.com/datowanroslan/",
+            "https://www.tiktok.com/@wanroslanwanhamat",
+            "https://www.facebook.com/datowanroslan"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Pengkalan Kubor\"",
+            "site:kelantan.gov.my \"Wan Roslan Wan Hamat\" Pengkalan Kubor",
+            "\"Pusat Khidmat ADUN\" \"Pengkalan Kubor\" \"Wan Roslan Wan Hamat\"",
+            "\"Wan Roslan Wan Hamat\" \"Pengkalan Kubor\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N02",
+      "name": "Kelaboran",
+      "representative": "Mohd Adenan Hassan",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/muslimatpasN02",
+          "instagram": "https://www.instagram.com/nansakai",
+          "tiktok": "https://www.tiktok.com/@cikgu_nan.official",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Kelaboran_(kawasan_negeri)",
+            "https://www.instagram.com/nansakai/",
+            "https://www.tiktok.com/@cikgu_nan.official",
+            "https://www.facebook.com/muslimatpasN02"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kelaboran\"",
+            "site:kelantan.gov.my \"Mohd Adenan Hassan\" Kelaboran",
+            "\"Pusat Khidmat ADUN\" \"Kelaboran\" \"Mohd Adenan Hassan\"",
+            "\"Mohd Adenan Hassan\" \"Kelaboran\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N03",
+      "name": "Pasir Pekan",
+      "representative": "Ahmad Yakob",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/DatoAhmadYakob",
+          "instagram": "https://www.instagram.com/datoahmadyakob",
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Pasir_Pekan_(kawasan_negeri)",
+            "https://www.facebook.com/DatoAhmadYakob/",
+            "https://www.instagram.com/datoahmadyakob/",
+            "https://www.facebook.com/DatoAhmadYakob"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Pasir Pekan\"",
+            "site:kelantan.gov.my \"Ahmad Yakob\" Pasir Pekan",
+            "\"Pusat Khidmat ADUN\" \"Pasir Pekan\" \"Ahmad Yakob\"",
+            "\"Ahmad Yakob\" \"Pasir Pekan\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N04",
+      "name": "Wakaf Bharu",
+      "representative": "Mohd Rusli Abdullah",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/ybhjmohdrusliabdullah",
+          "instagram": null,
+          "tiktok": "https://www.tiktok.com/@hjrusliabdullah",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Wakaf_Bharu_(kawasan_negeri)",
+            "https://www.facebook.com/ybhjmohdrusliabdullah/",
+            "https://www.tiktok.com/@hjrusliabdullah",
+            "https://www.facebook.com/ybhjmohdrusliabdullah"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Wakaf Bharu\"",
+            "site:kelantan.gov.my \"Mohd Rusli Abdullah\" Wakaf Bharu",
+            "\"Pusat Khidmat ADUN\" \"Wakaf Bharu\" \"Mohd Rusli Abdullah\"",
+            "\"Mohd Rusli Abdullah\" \"Wakaf Bharu\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N05",
+      "name": "Kijang",
+      "representative": "Dr. Izani Husin",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/pkd.kijang",
+          "instagram": "https://www.instagram.com/dr.izanihusin",
+          "tiktok": "https://www.tiktok.com/@izani.husin",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Kijang_(kawasan_negeri)",
+            "https://www.facebook.com/pkd.kijang/",
+            "https://www.instagram.com/dr.izanihusin/",
+            "https://www.tiktok.com/@izani.husin",
+            "https://www.facebook.com/pkd.kijang"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kijang\"",
+            "site:kelantan.gov.my \". Izani Husin\" Kijang",
+            "\"Pusat Khidmat ADUN\" \"Kijang\" \". Izani Husin\"",
+            "\". Izani Husin\" \"Kijang\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N06",
+      "name": "Chempaka",
+      "representative": "Nik Asma' Bahrum Nik Abdullah",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/NikBahrum",
+          "instagram": null,
+          "tiktok": "https://www.tiktok.com/@nikbahrum6",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Chempaka_(kawasan_negeri)",
+            "https://www.facebook.com/NikBahrum/",
+            "https://www.tiktok.com/@nikbahrum6",
+            "https://www.facebook.com/NikBahrum"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Chempaka\"",
+            "site:kelantan.gov.my \"Nik Asma' Bahrum Nik Abdullah\" Chempaka",
+            "\"Pusat Khidmat ADUN\" \"Chempaka\" \"Nik Asma' Bahrum Nik Abdullah\"",
+            "\"Nik Asma' Bahrum Nik Abdullah\" \"Chempaka\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N07",
+      "name": "Panchor",
+      "representative": "Mohd Amar Abdullah",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/datonikamar",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.instagram.com/mohd_homedesign/",
+            "https://www.facebook.com/datonikamar/",
+            "https://www.facebook.com/datonikamar"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Panchor\"",
+            "site:kelantan.gov.my \"Mohd Amar Abdullah\" Panchor",
+            "\"Pusat Khidmat ADUN\" \"Panchor\" \"Mohd Amar Abdullah\"",
+            "\"Mohd Amar Abdullah\" \"Panchor\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N08",
+      "name": "Tanjong Mas",
+      "representative": "Rohani Ibrahim",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/RohaniIbrahimOfficial",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/RohaniIbrahimOfficial/",
+            "https://www.facebook.com/RohaniIbrahimOfficial"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Tanjong Mas\"",
+            "site:kelantan.gov.my \"Rohani Ibrahim\" Tanjong Mas",
+            "\"Pusat Khidmat ADUN\" \"Tanjong Mas\" \"Rohani Ibrahim\"",
+            "\"Rohani Ibrahim\" \"Tanjong Mas\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N09",
+      "name": "Kota Lama",
+      "representative": "Hafidzah Mustakim",
+      "party": "AMANAH",
+      "coalition": "PH",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/drhafidzah",
+          "instagram": "https://www.instagram.com/drhafidzah",
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/drhafidzah/",
+            "https://www.instagram.com/drhafidzah/",
+            "https://www.facebook.com/drhafidzah"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kota Lama\"",
+            "site:kelantan.gov.my \"Hafidzah Mustakim\" Kota Lama",
+            "\"Pusat Khidmat ADUN\" \"Kota Lama\" \"Hafidzah Mustakim\"",
+            "\"Hafidzah Mustakim\" \"Kota Lama\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N10",
+      "name": "Bunut Payong",
+      "representative": "Shaari Mat Yaman",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/shaarimatyamanN10",
+          "instagram": null,
+          "tiktok": "https://www.tiktok.com/@shaarimatyaman_abeyie",
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/shaarimatyamanN10/",
+            "https://www.tiktok.com/@shaarimatyaman_abeyie",
+            "https://www.facebook.com/shaarimatyamanN10"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Bunut Payong\"",
+            "site:kelantan.gov.my \"Shaari Mat Yaman\" Bunut Payong",
+            "\"Pusat Khidmat ADUN\" \"Bunut Payong\" \"Shaari Mat Yaman\"",
+            "\"Shaari Mat Yaman\" \"Bunut Payong\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N11",
+      "name": "Tendong",
+      "representative": "Rozi Muhamad",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/rozi.muhamad",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": "https://x.com/MtdTendong",
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/DunTendong/",
+            "https://x.com/MtdTendong",
+            "https://www.facebook.com/rozi.muhamad"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Tendong\"",
+            "site:kelantan.gov.my \"Rozi Muhamad\" Tendong",
+            "\"Pusat Khidmat ADUN\" \"Tendong\" \"Rozi Muhamad\"",
+            "\"Rozi Muhamad\" \"Tendong\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N12",
+      "name": "Pengkalan Pasir",
+      "representative": "Mohd Nasriff Daud",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/nasriffDaud.66",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/nasriffDaud.66"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Pengkalan Pasir\"",
+            "site:kelantan.gov.my \"Mohd Nasriff Daud\" Pengkalan Pasir",
+            "\"Pusat Khidmat ADUN\" \"Pengkalan Pasir\" \"Mohd Nasriff Daud\"",
+            "\"Mohd Nasriff Daud\" \"Pengkalan Pasir\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N13",
+      "name": "Meranti",
+      "representative": "Mohd Nassuruddin Daud",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/mohdnassuruddin.hajidaud",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.tiktok.com/@501awani/video/7267505922103086342",
+            "https://www.facebook.com/mohdnassuruddin.hajidaud"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Meranti\"",
+            "site:kelantan.gov.my \"Mohd Nassuruddin Daud\" Meranti",
+            "\"Pusat Khidmat ADUN\" \"Meranti\" \"Mohd Nassuruddin Daud\"",
+            "\"Mohd Nassuruddin Daud\" \"Meranti\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N14",
+      "name": "Chetok",
+      "representative": "Abdul Razak Abdul Kadir",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/razakabdulkadir",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Chetok_(kawasan_negeri)",
+            "https://www.facebook.com/razakabdulkadir"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Chetok\"",
+            "site:kelantan.gov.my \"Abdul Razak Abdul Kadir\" Chetok",
+            "\"Pusat Khidmat ADUN\" \"Chetok\" \"Abdul Razak Abdul Kadir\"",
+            "\"Abdul Razak Abdul Kadir\" \"Chetok\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N15",
+      "name": "Gual Periok",
+      "representative": "Kamaruzaman Mohamad",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/KamaruzamanKz",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Gual_Periok_(kawasan_negeri)",
+            "https://www.facebook.com/KamaruzamanKz"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Gual Periok\"",
+            "site:kelantan.gov.my \"Kamaruzaman Mohamad\" Gual Periok",
+            "\"Pusat Khidmat ADUN\" \"Gual Periok\" \"Kamaruzaman Mohamad\"",
+            "\"Kamaruzaman Mohamad\" \"Gual Periok\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N16",
+      "name": "Apam Putra",
+      "representative": "Ridzuan Hashim",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/RidzuanHashim95",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Apam_Putra_(kawasan_negeri)",
+            "https://www.facebook.com/RidzuanHashim95"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Apam Putra\"",
+            "site:kelantan.gov.my \"Ridzuan Hashim\" Apam Putra",
+            "\"Pusat Khidmat ADUN\" \"Apam Putra\" \"Ridzuan Hashim\"",
+            "\"Ridzuan Hashim\" \"Apam Putra\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N17",
+      "name": "Salor",
+      "representative": "Saizol Ismail",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/saizol.ismail",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Salor_(kawasan_negeri)",
+            "https://www.facebook.com/saizol.ismail/",
+            "https://www.facebook.com/saizol.ismail"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Salor\"",
+            "site:kelantan.gov.my \"Saizol Ismail\" Salor",
+            "\"Pusat Khidmat ADUN\" \"Salor\" \"Saizol Ismail\"",
+            "\"Saizol Ismail\" \"Salor\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N18",
+      "name": "Pasir Tumboh",
+      "representative": "Abd Rahman Yunus",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/YbHj.AbdRahmanYunus",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Pasir_Tumboh_(kawasan_negeri)",
+            "https://www.facebook.com/YbHj.AbdRahmanYunus"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Pasir Tumboh\"",
+            "site:kelantan.gov.my \"Abd Rahman Yunus\" Pasir Tumboh",
+            "\"Pusat Khidmat ADUN\" \"Pasir Tumboh\" \"Abd Rahman Yunus\"",
+            "\"Abd Rahman Yunus\" \"Pasir Tumboh\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N19",
+      "name": "Demit",
+      "representative": "Noor Azam Khamis",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/AmboSayeYb",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Demit_(kawasan_negeri)",
+            "https://www.facebook.com/AmboSayeYb"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Demit\"",
+            "site:kelantan.gov.my \"Noor Azam Khamis\" Demit",
+            "\"Pusat Khidmat ADUN\" \"Demit\" \"Noor Azam Khamis\"",
+            "\"Noor Azam Khamis\" \"Demit\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N20",
+      "name": "Tawang",
+      "representative": "Hilmi Abdullah",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/pusatkhidmatduntawang",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Tawang_(kawasan_negeri)",
+            "https://www.facebook.com/pusatkhidmatduntawang"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Tawang\"",
+            "site:kelantan.gov.my \"Hilmi Abdullah\" Tawang",
+            "\"Pusat Khidmat ADUN\" \"Tawang\" \"Hilmi Abdullah\"",
+            "\"Hilmi Abdullah\" \"Tawang\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N21",
+      "name": "Pantai Irama",
+      "representative": "Abdullah Mat Yasim",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/pkdpantaiirama",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Pantai_Irama_(kawasan_negeri)",
+            "https://www.facebook.com/pkdpantaiirama"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Pantai Irama\"",
+            "site:kelantan.gov.my \"Abdullah Mat Yasim\" Pantai Irama",
+            "\"Pusat Khidmat ADUN\" \"Pantai Irama\" \"Abdullah Mat Yasim\"",
+            "\"Abdullah Mat Yasim\" \"Pantai Irama\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N22",
+      "name": "Jelawat",
+      "representative": "Zameri Mat Nawang",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/LoyarZameri",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Jelawat_(kawasan_negeri)",
+            "https://www.facebook.com/LoyarZameri"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Jelawat\"",
+            "site:kelantan.gov.my \"Zameri Mat Nawang\" Jelawat",
+            "\"Pusat Khidmat ADUN\" \"Jelawat\" \"Zameri Mat Nawang\"",
+            "\"Zameri Mat Nawang\" \"Jelawat\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N23",
+      "name": "Melor",
+      "representative": "Wan Rohimi Wan Daud",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/WanRohimiWanDaud",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.tiktok.com/discover/wan-rohimi-wan-daud",
+            "https://www.facebook.com/WanRohimiWanDaud"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Melor\"",
+            "site:kelantan.gov.my \"Wan Rohimi Wan Daud\" Melor",
+            "\"Pusat Khidmat ADUN\" \"Melor\" \"Wan Rohimi Wan Daud\"",
+            "\"Wan Rohimi Wan Daud\" \"Melor\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N24",
+      "name": "Kadok",
+      "representative": "Azami Md Nor",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/azamimnor",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/kadok.kulai/",
+            "https://www.facebook.com/azamimnor"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kadok\"",
+            "site:kelantan.gov.my \"Azami Md Nor\" Kadok",
+            "\"Pusat Khidmat ADUN\" \"Kadok\" \"Azami Md Nor\"",
+            "\"Azami Md Nor\" \"Kadok\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N25",
+      "name": "Kok Lanas",
+      "representative": "Mohamed Farid Mohamed Zawawi",
+      "party": "Bebas",
+      "coalition": null,
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/DatoFaridZawawi",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/DatoFaridZawawi"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kok Lanas\"",
+            "site:kelantan.gov.my \"Mohamed Farid Mohamed Zawawi\" Kok Lanas",
+            "\"Pusat Khidmat ADUN\" \"Kok Lanas\" \"Mohamed Farid Mohamed Zawawi\"",
+            "\"Mohamed Farid Mohamed Zawawi\" \"Kok Lanas\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N26",
+      "name": "Bukit Panau",
+      "representative": "Abdul Fatah Mahmood",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/pusatkhidmatdunbukitpanau",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/pusatkhidmatdunbukitpanau/posts/1746486328828115/",
+            "https://www.facebook.com/pusatkhidmatdunbukitpanau"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Bukit Panau\"",
+            "site:kelantan.gov.my \"Abdul Fatah Mahmood\" Bukit Panau",
+            "\"Pusat Khidmat ADUN\" \"Bukit Panau\" \"Abdul Fatah Mahmood\"",
+            "\"Abdul Fatah Mahmood\" \"Bukit Panau\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N27",
+      "name": "Gual Ipoh",
+      "representative": "Bahari Mohamad Nor",
+      "party": "BERSATU",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/Yb-Bahari-Mohamad-Nor-N27",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/SHOPBAHARI/",
+            "https://www.facebook.com/Yb-Bahari-Mohamad-Nor-N27"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Gual Ipoh\"",
+            "site:kelantan.gov.my \"Bahari Mohamad Nor\" Gual Ipoh",
+            "\"Pusat Khidmat ADUN\" \"Gual Ipoh\" \"Bahari Mohamad Nor\"",
+            "\"Bahari Mohamad Nor\" \"Gual Ipoh\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N28",
+      "name": "Kemahang",
+      "representative": "Md Anizam Ab Rahman",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/Pusat-Khidmat-Dun-Kemahang-100063527980554",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/Pusat-Khidmat-Dun-Kemahang-100063527980554"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kemahang\"",
+            "site:kelantan.gov.my \"Md Anizam Ab Rahman\" Kemahang",
+            "\"Pusat Khidmat ADUN\" \"Kemahang\" \"Md Anizam Ab Rahman\"",
+            "\"Md Anizam Ab Rahman\" \"Kemahang\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N29",
+      "name": "Selising",
+      "representative": "Tuan Mohd Saripuddin Tuan Ismail",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/MTDSelising",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.instagram.com/mohd_homedesign/",
+            "https://www.facebook.com/MTDSelising"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Selising\"",
+            "site:kelantan.gov.my \"Mohd Saripuddin Ismail\" Selising",
+            "\"Pusat Khidmat ADUN\" \"Selising\" \"Mohd Saripuddin Ismail\"",
+            "\"Mohd Saripuddin Ismail\" \"Selising\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N30",
+      "name": "Limbongan",
+      "representative": "Nor Asilah Mohamed Zin",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/asilah.zin",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.tiktok.com/discover/ustazah-nor-asilah-zin",
+            "https://www.facebook.com/asilah.zin"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Limbongan\"",
+            "site:kelantan.gov.my \"Nor Asilah Mohamed Zin\" Limbongan",
+            "\"Pusat Khidmat ADUN\" \"Limbongan\" \"Nor Asilah Mohamed Zin\"",
+            "\"Nor Asilah Mohamed Zin\" \"Limbongan\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N31",
+      "name": "Semerak",
+      "representative": "Nor Sham Sulaiman",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/norshamsulaimann",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/norshamsulaimann/mentions/",
+            "https://www.instagram.com/p/DFXG2-AswoU/",
+            "https://www.facebook.com/norshamsulaimann"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Semerak\"",
+            "site:kelantan.gov.my \"Nor Sham Sulaiman\" Semerak",
+            "\"Pusat Khidmat ADUN\" \"Semerak\" \"Nor Sham Sulaiman\"",
+            "\"Nor Sham Sulaiman\" \"Semerak\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N32",
+      "name": "Gaal",
+      "representative": "Mohd Rodzi Jaafar",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/ustazrodzijaafar",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.instagram.com/mohd_homedesign/",
+            "https://www.facebook.com/ustazrodzijaafar"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Gaal\"",
+            "site:kelantan.gov.my \"Mohd Rodzi Jaafar\" Gaal",
+            "\"Pusat Khidmat ADUN\" \"Gaal\" \"Mohd Rodzi Jaafar\"",
+            "\"Mohd Rodzi Jaafar\" \"Gaal\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N33",
+      "name": "Pulai Chondong",
+      "representative": "Azhar Salleh",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": "contact@mypov.com.my",
+          "office_phone": "+603-627-99276",
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/Ustaz-Azhar-Salleh-61574839175516",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/pusatkhidmatdunpulaichondong/",
+            "https://www.facebook.com/Ustaz-Azhar-Salleh-61574839175516"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Pulai Chondong\"",
+            "site:kelantan.gov.my \"Azhar Salleh\" Pulai Chondong",
+            "\"Pusat Khidmat ADUN\" \"Pulai Chondong\" \"Azhar Salleh\"",
+            "\"Azhar Salleh\" \"Pulai Chondong\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N34",
+      "name": "Temangan",
+      "representative": "Mohamed Fadzli Hassan",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/mohamedfadzli.hassan",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.facebook.com/mohamedfadzli.hassan"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Temangan\"",
+            "site:kelantan.gov.my \"Mohamed Fadzli Hassan\" Temangan",
+            "\"Pusat Khidmat ADUN\" \"Temangan\" \"Mohamed Fadzli Hassan\"",
+            "\"Mohamed Fadzli Hassan\" \"Temangan\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N35",
+      "name": "Kemuning",
+      "representative": "Ahmad Zakhran Mat Noor",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/YBAhmadZakhran",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Kemuning_(kawasan_negeri)",
+            "https://www.facebook.com/people/Pusat-Khidmat-DUN-Kemuning/100057178640874/",
+            "https://www.instagram.com/p/DZUjnwLE4R_/",
+            "https://www.facebook.com/YBAhmadZakhran"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kemuning\"",
+            "site:kelantan.gov.my \"Ahmad Zakhran Mat Noor\" Kemuning",
+            "\"Pusat Khidmat ADUN\" \"Kemuning\" \"Ahmad Zakhran Mat Noor\"",
+            "\"Ahmad Zakhran Mat Noor\" \"Kemuning\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N36",
+      "name": "Bukit Bunga",
+      "representative": "Mohd Almidi Jaafar",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/almidibukitbunga",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Bukit_Bunga_(kawasan_negeri)",
+            "https://www.facebook.com/almidibukitbunga"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Bukit Bunga\"",
+            "site:kelantan.gov.my \"Mohd Almidi Jaafar\" Bukit Bunga",
+            "\"Pusat Khidmat ADUN\" \"Bukit Bunga\" \"Mohd Almidi Jaafar\"",
+            "\"Mohd Almidi Jaafar\" \"Bukit Bunga\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N37",
+      "name": "Air Lanas",
+      "representative": "Kamarudin Md Nor",
+      "party": "BERSATU",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/PusatKhidmatDunAirLanas",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Ayer_Lanas_(kawasan_negeri)",
+            "https://www.facebook.com/PusatKhidmatDunAirLanas"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Air Lanas\"",
+            "site:kelantan.gov.my \"Kamarudin Md Nor\" Air Lanas",
+            "\"Pusat Khidmat ADUN\" \"Air Lanas\" \"Kamarudin Md Nor\"",
+            "\"Kamarudin Md Nor\" \"Air Lanas\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N38",
+      "name": "Kuala Balah",
+      "representative": "Abdul Hadi Awang Kechil",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/datoabdulhadikualabalah",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Kuala_Balah_(kawasan_negeri)",
+            "https://www.facebook.com/pkdn38kualabalah/posts/penghulu-penghulu-dun-kuala-balah-mewakili-yb-dato-haji-abdul-hadi-awang-kechil-/122161530110907358/",
+            "https://www.facebook.com/datoabdulhadikualabalah"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Kuala Balah\"",
+            "site:kelantan.gov.my \"Abdul Hadi Awang Kechil\" Kuala Balah",
+            "\"Pusat Khidmat ADUN\" \"Kuala Balah\" \"Abdul Hadi Awang Kechil\"",
+            "\"Abdul Hadi Awang Kechil\" \"Kuala Balah\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N39",
+      "name": "Mengkebang",
+      "representative": "Zubir Abu Bakar",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/hjzubirabubakar",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Mengkebang_(kawasan_negeri)",
+            "https://www.tiktok.com/@hjzubir73/video/7261537210539855106",
+            "https://www.facebook.com/hjzubirabubakar"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Mengkebang\"",
+            "site:kelantan.gov.my \"Zubir Abu Bakar\" Mengkebang",
+            "\"Pusat Khidmat ADUN\" \"Mengkebang\" \"Zubir Abu Bakar\"",
+            "\"Zubir Abu Bakar\" \"Mengkebang\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N40",
+      "name": "Guchil",
+      "representative": "Hilmi Abdullah",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/lawyerhilmiabdullah",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Guchil_(kawasan_negeri)",
+            "https://www.facebook.com/lawyerhilmiabdullah"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Guchil\"",
+            "site:kelantan.gov.my \"Hilmi Abdullah\" Guchil",
+            "\"Pusat Khidmat ADUN\" \"Guchil\" \"Hilmi Abdullah\"",
+            "\"Hilmi Abdullah\" \"Guchil\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N41",
+      "name": "Manek Urai",
+      "representative": "Mohd Fauzi Abdullah",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/mfauzi.abd",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Manek_Urai_(kawasan_negeri)",
+            "https://www.facebook.com/mfauzi.abd"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Manek Urai\"",
+            "site:kelantan.gov.my \"Mohd Fauzi Abdullah\" Manek Urai",
+            "\"Pusat Khidmat ADUN\" \"Manek Urai\" \"Mohd Fauzi Abdullah\"",
+            "\"Mohd Fauzi Abdullah\" \"Manek Urai\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N42",
+      "name": "Dabong",
+      "representative": "Ku Mohd Zaki Ku Hussien",
+      "party": "PAS",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/Ku-Mohd-Zaki-Ku-Hussien-318804515486955",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Dabong_(kawasan_negeri)",
+            "https://www.facebook.com/Ku-Mohd-Zaki-Ku-Hussien-318804515486955"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Dabong\"",
+            "site:kelantan.gov.my \"Ku Mohd Zaki Ku Hussien\" Dabong",
+            "\"Pusat Khidmat ADUN\" \"Dabong\" \"Ku Mohd Zaki Ku Hussien\"",
+            "\"Ku Mohd Zaki Ku Hussien\" \"Dabong\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N43",
+      "name": "Nenggiri",
+      "representative": "Mohd Azmawi Fikri Abdul Ghani",
+      "party": "UMNO",
+      "coalition": "BN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/azmawifikri",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://ms.wikipedia.org/wiki/Nenggiri_(kawasan_negeri)",
+            "https://www.facebook.com/reel/537929865799692/",
+            "https://www.facebook.com/azmawifikri"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Nenggiri\"",
+            "site:kelantan.gov.my \"Mohd Azmawi Fikri Abdul Ghani\" Nenggiri",
+            "\"Pusat Khidmat ADUN\" \"Nenggiri\" \"Mohd Azmawi Fikri Abdul Ghani\"",
+            "\"Mohd Azmawi Fikri Abdul Ghani\" \"Nenggiri\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N44",
+      "name": "Paloh",
+      "representative": "Shaari Mat Hussain",
+      "party": "BERSATU",
+      "coalition": "PN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/datoshaaripaloh",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.tiktok.com/@dato_shaari/video/7263963277711985928",
+            "https://www.facebook.com/datoshaaripaloh"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Paloh\"",
+            "site:kelantan.gov.my \"Shaari Mat Hussain\" Paloh",
+            "\"Pusat Khidmat ADUN\" \"Paloh\" \"Shaari Mat Hussain\"",
+            "\"Shaari Mat Hussain\" \"Paloh\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    },
+    {
+      "code": "N45",
+      "name": "Galas",
+      "representative": "Mohd Syahbuddin Hashim",
+      "party": "UMNO",
+      "coalition": "BN",
+      "enriched_data": {
+        "contact_details": {
+          "official_email": null,
+          "office_phone": null,
+          "whatsapp_hotline": null,
+          "service_center_address": null,
+          "official_website": null
+        },
+        "social_media": {
+          "facebook": "https://www.facebook.com/mohdsyahbuddin.hashim",
+          "instagram": null,
+          "tiktok": null,
+          "x_twitter": null,
+          "youtube": null
+        },
+        "metadata": {
+          "confidence_score": "MEDIUM",
+          "primary_sources": [
+            "https://www.tiktok.com/@malaysiagazette/video/7426199323882409223",
+            "https://www.facebook.com/mohdsyahbuddin.hashim"
+          ],
+          "queries_attempted": [
+            "site:ms.wikipedia.org \"Galas\"",
+            "site:kelantan.gov.my \"Mohd Syahbuddin Hashim\" Galas",
+            "\"Pusat Khidmat ADUN\" \"Galas\" \"Mohd Syahbuddin Hashim\"",
+            "\"Mohd Syahbuddin Hashim\" \"Galas\" site:facebook.com OR site:tiktok.com"
+          ],
+          "notes": null
+        }
+      }
+    }
+  ]
+}
